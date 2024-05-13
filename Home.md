@@ -1,0 +1,1 @@
+The plugin's wiki can be found on my [website](https://remigio07.me/basicfunctions/wiki).
